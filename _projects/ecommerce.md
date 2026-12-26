@@ -8,22 +8,13 @@ tools: "Python, scikit-learn, pandas, Chart.js"
 repo_url: "https://github.com/ynhi-ng/data-science-projects/tree/main/ecommerce"
 demo_url: "/assets/reports/ecommerce/index.html"
 visual_image: "/assets/images/projects/ecommerce.png"
+order: 1
+short: "Sales"
+icon: "£"
+colour: "#f3a6c0"
+tags: ["Analysis", "Python"]
+question: "Who are the customers, and what drives revenue?"
 ---
-
-**Status:** Complete · **Tools:** {{ page.tools }}
-
-[View code]({{ page.repo_url }}) · [Interactive report]({{ page.demo_url | relative_url }})
-
-## Final visual
-
-{% if page.visual_image %}
-<figure class="project-visual">
-  <img src="{{ page.visual_image | relative_url }}" alt="E-Commerce sales report">
-  <figcaption class="project-visual__caption">Interactive HTML report — revenue, segments, and product views (<code>index.html</code>).</figcaption>
-</figure>
-{% else %}
-<p>Interactive HTML report in the project folder: <code>ecommerce/report/index.html</code>.</p>
-{% endif %}
 
 ## Problem & context
 

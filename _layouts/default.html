@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.url == "/" %}{{ site.title }}{% else %}{{ page.title }} | {{ site.name }}{% endif %}</title>
+  <meta name="description" content="{{ page.excerpt | default: site.description | strip_html | strip_newlines | escape }}">
+  <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
+</head>
+<body>
+<div class="frame">
+  <nav class="pill">
+    <a class="logo" href="{{ '/' | relative_url }}">nhi.</a>
+    {% for item in site.data.navigation.main %}
+      {% assign first = item.url | slice: 0 %}
+      {% if first == "#" %}
+        <a href="{{ item.url }}"><sup>{{ forloop.index }}</sup>{{ item.title }}</a>
+      {% else %}
+        <a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}><sup>{{ forloop.index }}</sup>{{ item.title }}</a>
+      {% endif %}
+    {% endfor %}
+  </nav>
+  <main>
+    {{ content }}
+  </main>
+  <footer id="contacts">
+    <h2>Contacts</h2>
+    <ul>
+      <li><a href="{{ site.linkedin }}">LinkedIn</a></li>
+      <li><a href="{{ site.github }}">GitHub</a></li>
+      {% if site.contact_email != "" %}<li><a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a></li>{% endif %}
+    </ul>
+  </footer>
+</div>
+</body>
+</html>

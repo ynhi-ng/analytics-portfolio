@@ -1,9 +1,21 @@
 # Analytics Portfolio
 
-Personal portfolio site (Jekyll, Minimal Mistakes). Project code:
-[data-science-projects](https://github.com/ynhi-ng/data-science-projects).
+Personal portfolio site, built with Jekyll and its own layouts.
+Project code: [data-science-projects](https://github.com/ynhi-ng/data-science-projects).
 
 ## Layout
 
-- `_pages/`, `_projects/`, `_posts/` — content
-- `assets/` — styles, scripts, images, reports
+- `index.html` — home page
+- `_pages/` — About, Projects, Posts
+- `_projects/` — one file per project
+- `_posts/` — posts
+- `_layouts/`, `_includes/`, `assets/` — design
+
+## Add a project
+
+Copy a file in `_projects/` and set `title`, `question`, `tags`, `visual_image`,
+`order`, `short`, `icon` and `colour`. The home page shows the first six by `order`.
+
+## Resume and email
+
+Set `resume` and `contact_email` in `_config.yml`.

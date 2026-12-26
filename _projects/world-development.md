@@ -6,23 +6,14 @@ status: complete
 category: eda
 tools: "R, R Markdown, ggplot2, dplyr"
 repo_url: "https://github.com/ynhi-ng/data-science-projects/tree/main/world-development"
-# visual_image: /assets/images/projects/world-development.png
+visual_image: /assets/images/projects/world-development.svg
+order: 6
+short: "World"
+icon: "◎"
+colour: "#9bb89a"
+tags: ["Analysis", "R"]
+question: "How does foreign investment differ across countries?"
 ---
-
-**Status:** Complete · **Tools:** {{ page.tools }}
-
-[View code]({{ page.repo_url }})
-
-## Final visual
-
-{% if page.visual_image %}
-<figure class="project-visual">
-  <img src="{{ page.visual_image | relative_url }}" alt="World development EDA report">
-  <figcaption class="project-visual__caption">R Markdown report visuals — knit <code>notebooks/world_development.rmd</code>.</figcaption>
-</figure>
-{% else %}
-<p>Final product: R Markdown report.</p>
-{% endif %}
 
 ## Problem & context
 

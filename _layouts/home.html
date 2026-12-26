@@ -1,0 +1,14 @@
+---
+layout: default
+---
+<section class="stage">
+  {% assign projects = site.projects | sort: "order" %}
+  {% for project in projects limit: 6 %}
+    <a class="float f{{ forloop.index }}" href="{{ project.url | relative_url }}"><span style="background: {{ project.colour }}">{{ project.icon }}</span>{{ project.short }}</a>
+  {% endfor %}
+  <div class="hello">
+    <p class="bubble">welcome!</p>
+    {% include avatar.html %}
+    {{ content }}
+  </div>
+</section>

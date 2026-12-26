@@ -7,22 +7,13 @@ category: dashboard
 tools: "R, Shiny, plotly, dplyr"
 repo_url: "https://github.com/ynhi-ng/data-science-projects/tree/main/broadway-box-office"
 visual_image: /assets/images/projects/broadway.png
+order: 3
+short: "Broadway"
+icon: "★"
+colour: "#f0c75e"
+tags: ["Dashboard", "R"]
+question: "How did Broadway fall and recover around 2020?"
 ---
-
-**Status:** Complete · **Tools:** {{ page.tools }}
-
-[View code]({{ page.repo_url }})
-
-## Final visual
-
-{% if page.visual_image %}
-<figure class="project-visual">
-  <img src="{{ page.visual_image | relative_url }}" alt="Broadway box office dashboard">
-  <figcaption class="project-visual__caption">RShiny dashboard — weekly snapshot, leaderboard, and trend explorer.</figcaption>
-</figure>
-{% else %}
-<p>Final product: RShiny app (<code>broadway-box-office/report/app.R</code>)</p>
-{% endif %}
 
 ## Problem & context
 

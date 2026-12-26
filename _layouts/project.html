@@ -1,0 +1,19 @@
+---
+layout: default
+---
+<header class="title small">
+  <h1>{{ page.title }}</h1>
+  <p class="tags" style="--c: {{ page.colour }}">{% for tag in page.tags %}<span>{{ tag }}</span>{% endfor %}</p>
+  <p class="question">{{ page.question }}</p>
+  <p class="buttons">
+    {% if page.demo_url %}<a href="{{ page.demo_url | relative_url }}">Open the report</a>{% endif %}
+    {% if page.repo_url %}<a href="{{ page.repo_url }}">View code</a>{% endif %}
+  </p>
+</header>
+{% if page.visual_image %}
+<figure class="hero-picture"><img src="{{ page.visual_image | relative_url }}" alt="{{ page.title | escape }}"></figure>
+{% endif %}
+<article class="paper">
+  <p class="tools"><strong>Tools:</strong> {{ page.tools }}</p>
+  {{ content }}
+</article>

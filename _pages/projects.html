@@ -1,0 +1,18 @@
+---
+permalink: /projects/
+title: "Projects"
+layout: default
+---
+<header class="title"><h1>Projects</h1><p>Every project starts with a question.</p></header>
+<div class="gallery">
+  {% assign projects = site.projects | sort: "order" %}
+  {% for project in projects %}
+    {% assign link = project.url | relative_url %}
+    <article class="card" style="--c: {{ project.colour }}">
+      <a class="picture" href="{{ link }}" tabindex="-1"><img src="{{ project.visual_image | relative_url }}" alt=""></a>
+      <h2><a href="{{ link }}">{{ project.title }}</a></h2>
+      <p class="tags">{% for tag in project.tags %}<span>{{ tag }}</span>{% endfor %}</p>
+      <p class="question">{{ project.question }}</p>
+    </article>
+  {% endfor %}
+</div>

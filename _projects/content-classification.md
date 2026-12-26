@@ -6,11 +6,14 @@ status: complete
 category: ml
 tools: "Python, pandas, scikit-learn"
 repo_url: "https://github.com/ynhi-ng/data-science-projects/tree/main/content-classification"
+visual_image: /assets/images/projects/content-classification.svg
+order: 2
+short: "Forum"
+icon: "Aa"
+colour: "#9b8cf0"
+tags: ["Machine learning", "Python"]
+question: "Can language alone tell which posts are about the course?"
 ---
-
-**Status:** Complete · **Tools:** {{ page.tools }}
-
-[View code]({{ page.repo_url }})
 
 ## What I found
 

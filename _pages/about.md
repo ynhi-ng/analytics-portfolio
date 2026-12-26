@@ -1,7 +1,6 @@
 ---
 permalink: /about/
 title: "About"
-author_profile: true
 ---
 
 I'm Nhi Nguyen, and I investigate complex datasets and behavioral logs to uncover hidden patterns that standard observation misses: turning unstructured data into clear visual stories, actionable insights, and reliable models.
@@ -38,9 +37,10 @@ Technical insights are only valuable if they can be understood and acted upon:
 
 **Latest Experiment:** Using text embeddings and similarity thresholds to extract cognitive patterns from unstructured text.
 
-
-## Find me
-
-- [GitHub](https://github.com/ynhi-ng)
-- [Project code](https://github.com/ynhi-ng/data-science-projects)
-- [LinkedIn](https://www.linkedin.com/in/nhinguyen12/)
+<p class="resume">
+{% if site.resume != "" %}
+  <a href="{{ site.resume | relative_url }}" download>View my resume</a>
+{% else %}
+  <span>View my resume (coming soon)</span>
+{% endif %}
+</p>
