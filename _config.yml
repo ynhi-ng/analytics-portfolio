@@ -23,6 +23,7 @@ exclude:
   - Gemfile.lock
   - vendor
   - prototype
+  - MANUAL.md
 
 plugins:
   - jekyll-sitemap

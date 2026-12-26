@@ -1,13 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice"><style>
-.bob{animation:bob 3.4s ease-in-out infinite}.late{animation-delay:-1.7s}
-.grow{transform-box:fill-box;transform-origin:bottom;animation:grow 3s ease-in-out infinite alternate}
-.blink{animation:blink 1.4s steps(1) infinite}.half{animation-delay:-.7s}
-.draw{stroke-dasharray:420;animation:draw 3.5s ease-in-out infinite}
-.pop{transform-box:fill-box;transform-origin:center;animation:pop 2.4s ease-in-out infinite}
-@keyframes bob{50%{transform:translateY(-8px)}}
-@keyframes grow{from{transform:scaleY(.35)}to{transform:scaleY(1)}}
-@keyframes blink{50%{opacity:.25}}
-@keyframes draw{0%{stroke-dashoffset:420}55%,100%{stroke-dashoffset:0}}
-@keyframes pop{50%{transform:scale(1.45)}}
-@media (prefers-reduced-motion:reduce){*{animation:none!important}}
-</style><rect width="320" height="200" fill="#fde3ec"/><path class="draw" d="M45 165L275 45" stroke="#e58aab" stroke-width="5"/><circle class="pop" style="animation-delay:-0.0s" cx="65" cy="150" r="7" fill="#1a2332"/><circle class="pop" style="animation-delay:-0.3s" cx="95" cy="148" r="7" fill="#1a2332"/><circle class="pop" style="animation-delay:-0.6s" cx="112" cy="120" r="7" fill="#1a2332"/><circle class="pop" style="animation-delay:-0.9s" cx="145" cy="118" r="7" fill="#1a2332"/><circle class="pop" style="animation-delay:-1.2s" cx="170" cy="92" r="7" fill="#1a2332"/><circle class="pop" style="animation-delay:-1.5s" cx="198" cy="100" r="7" fill="#1a2332"/><circle class="pop" style="animation-delay:-1.8s" cx="222" cy="68" r="7" fill="#1a2332"/><circle class="pop" style="animation-delay:-2.1s" cx="255" cy="62" r="7" fill="#1a2332"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice"><rect width="320" height="200" fill="#fde3ec"/><path d="M45 165L275 45" stroke="#e58aab" stroke-width="5"/><circle cx="65" cy="150" r="7" fill="#1a2332"/><circle cx="95" cy="148" r="7" fill="#1a2332"/><circle cx="112" cy="120" r="7" fill="#1a2332"/><circle cx="145" cy="118" r="7" fill="#1a2332"/><circle cx="170" cy="92" r="7" fill="#1a2332"/><circle cx="198" cy="100" r="7" fill="#1a2332"/><circle cx="222" cy="68" r="7" fill="#1a2332"/><circle cx="255" cy="62" r="7" fill="#1a2332"/></svg>

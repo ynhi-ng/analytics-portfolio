@@ -3,9 +3,9 @@ permalink: /about/
 title: "About"
 layout: default
 ---
-<header class="title"><h1>About</h1><p class="cue">Scroll to read more</p></header>
+<header class="title"><h1>About</h1></header>
 
-<div class="story" markdown="1">
+<div class="paper" markdown="1">
 
 ## Why data
 
