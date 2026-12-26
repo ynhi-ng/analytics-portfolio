@@ -8,21 +8,18 @@
   <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
 </head>
 <body>
+<div class="progress" aria-hidden="true"></div>
 <div class="frame">
   <nav class="pill">
     <a class="logo" href="{{ '/' | relative_url }}">nhi.</a>
     {% for item in site.data.navigation.main %}
-      {% assign first = item.url | slice: 0 %}
-      {% if first == "#" %}
-        <a href="{{ item.url }}"><sup>{{ forloop.index }}</sup>{{ item.title }}</a>
-      {% else %}
-        <a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}><sup>{{ forloop.index }}</sup>{{ item.title }}</a>
-      {% endif %}
+      <a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}><sup>{{ forloop.index }}</sup>{{ item.title }}</a>
     {% endfor %}
   </nav>
   <main>
     {{ content }}
   </main>
+  {% if page.url == "/" %}
   <footer id="contacts">
     <h2>Contacts</h2>
     <ul>
@@ -31,6 +28,8 @@
       {% if site.contact_email != "" %}<li><a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a></li>{% endif %}
     </ul>
   </footer>
+  {% endif %}
 </div>
+<script src="{{ '/assets/js/site.js' | relative_url }}"></script>
 </body>
 </html>

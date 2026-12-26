@@ -6,7 +6,7 @@ status: complete
 category: dashboard
 tools: "R, Shiny, plotly, dplyr"
 repo_url: "https://github.com/ynhi-ng/data-science-projects/tree/main/broadway-box-office"
-visual_image: /assets/images/projects/broadway.png
+visual_image: /assets/images/projects/broadway-box-office.svg
 order: 3
 short: "Broadway"
 icon: "★"

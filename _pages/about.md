@@ -1,9 +1,11 @@
 ---
 permalink: /about/
 title: "About"
+layout: default
 ---
+<header class="title"><h1>About</h1><p class="cue">Scroll to read more</p></header>
 
-I'm Nhi Nguyen, and I investigate complex datasets and behavioral logs to uncover hidden patterns that standard observation misses: turning unstructured data into clear visual stories, actionable insights, and reliable models.
+<div class="story" markdown="1">
 
 ## Why data
 
@@ -44,3 +46,5 @@ Technical insights are only valuable if they can be understood and acted upon:
   <span>View my resume (coming soon)</span>
 {% endif %}
 </p>
+
+</div>

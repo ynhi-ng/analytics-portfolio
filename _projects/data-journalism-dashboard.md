@@ -6,7 +6,7 @@ status: complete
 category: dashboard
 tools: "R, Shiny, plotly, DT"
 repo_url: "https://github.com/ynhi-ng/data-science-projects/tree/main/data-journalism"
-visual_image: /assets/images/projects/data-journalism.png
+visual_image: /assets/images/projects/data-journalism-dashboard.svg
 order: 4
 short: "Media"
 icon: "¶"

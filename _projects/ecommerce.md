@@ -7,7 +7,7 @@ category: eda
 tools: "Python, scikit-learn, pandas, Chart.js"
 repo_url: "https://github.com/ynhi-ng/data-science-projects/tree/main/ecommerce"
 demo_url: "/assets/reports/ecommerce/index.html"
-visual_image: "/assets/images/projects/ecommerce.png"
+visual_image: /assets/images/projects/ecommerce.svg
 order: 1
 short: "Sales"
 icon: "£"

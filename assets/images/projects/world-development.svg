@@ -1,1 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" aria-hidden="true" preserveAspectRatio="xMidYMid slice"><rect width="320" height="200" fill="#dcebd9"/><circle cx="160" cy="100" r="72" fill="#fff"/><path d="M88 100h144M160 28c-52 40-52 104 0 144M160 28c52 40 52 104 0 144" fill="none" stroke="#7fa57e" stroke-width="4"/><circle cx="125" cy="75" r="7" fill="#f0c75e"/><circle cx="192" cy="118" r="7" fill="#f0c75e"/><circle cx="178" cy="62" r="7" fill="#f0c75e"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice"><style>
+.bob{animation:bob 3.4s ease-in-out infinite}.late{animation-delay:-1.7s}
+.grow{transform-box:fill-box;transform-origin:bottom;animation:grow 3s ease-in-out infinite alternate}
+.blink{animation:blink 1.4s steps(1) infinite}.half{animation-delay:-.7s}
+.draw{stroke-dasharray:420;animation:draw 3.5s ease-in-out infinite}
+.pop{transform-box:fill-box;transform-origin:center;animation:pop 2.4s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-8px)}}
+@keyframes grow{from{transform:scaleY(.35)}to{transform:scaleY(1)}}
+@keyframes blink{50%{opacity:.25}}
+@keyframes draw{0%{stroke-dashoffset:420}55%,100%{stroke-dashoffset:0}}
+@keyframes pop{50%{transform:scale(1.45)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><rect width="320" height="200" fill="#dcebd9"/><g class="bob"><circle cx="160" cy="100" r="72" fill="#fff"/><path d="M88 100h144M160 28c-52 40-52 104 0 144M160 28c52 40 52 104 0 144" fill="none" stroke="#7fa57e" stroke-width="4"/><circle class="pop" style="animation-delay:-0.0s" cx="125" cy="75" r="7" fill="#f0c75e"/><circle class="pop" style="animation-delay:-0.3s" cx="192" cy="118" r="7" fill="#f0c75e"/><circle class="pop" style="animation-delay:-0.6s" cx="178" cy="62" r="7" fill="#f0c75e"/></g></svg>

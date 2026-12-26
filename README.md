@@ -14,7 +14,7 @@ Project code: [data-science-projects](https://github.com/ynhi-ng/data-science-pr
 ## Add a project
 
 Copy a file in `_projects/` and set `title`, `question`, `tags`, `visual_image`,
-`order`, `short`, `icon` and `colour`. The home page shows the first six by `order`.
+`order`, `short`, `icon` and `colour`. `order` sets the position on the Projects page.
 
 ## Resume and email
 
